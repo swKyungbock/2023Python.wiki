@@ -2,7 +2,7 @@
 
 ## [수업목차]
 [[1] Python 시작하기 : 9월 1주](https://github.com/swKyungbock/2019_Python/wiki/01.-Python-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0)<br>
-[[0] 오리엔테이션](https://github.com/swKyungbock/2023Python/blob/main/00_%EC%98%A4%EB%A6%AC%EC%97%94%ED%85%8C%EC%9D%B4%EC%85%98.pdf)<br><br>
+[[0] 오리엔테이션](https://github.com/swKyungbock/2023Python/wiki/00_%EC%98%A4%EB%A6%AC%EC%97%94%ED%85%8C%EC%9D%B4%EC%85%98)<br><br>
 
 ***
 ## Python 관련 자료<br>
