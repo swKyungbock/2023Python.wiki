@@ -1,7 +1,7 @@
 ### Welcome to the 2023 Python!
 
 ## [수업목차]
-[1] Python 시작하기 : 9월 1주<br>
+[1] Python 시작하기_입출력,변수 : 9월 2주<br>
 [[0] 오리엔테이션 : 9월 1주](https://github.com/swKyungbock/2023Python/wiki/00_%EC%98%A4%EB%A6%AC%EC%97%94%ED%85%8C%EC%9D%B4%EC%85%98)<br><br>
 
 ***
