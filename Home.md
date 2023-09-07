@@ -1,7 +1,7 @@
 ### Welcome to the 2023 Python!
 
 ## [수업목차]
-[[2] 조건문](https://github.com/swKyungbock/2023Python/wiki/02-%EC%A1%B0%EA%B1%B4%EB%AC%B8) 
+[[2] 조건문 : 9월 2주](https://github.com/swKyungbock/2023Python/wiki/02-%EC%A1%B0%EA%B1%B4%EB%AC%B8) <br>
 [[1] Python 시작하기_입출력,변수 : 9월 2주](https://github.com/swKyungbock/2023Python/wiki/01-Python%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0,-%EC%9E%85%EC%B6%9C%EB%A0%A5,-%EB%B3%80%EC%88%98)<br>
 [[0] 오리엔테이션 : 9월 1주](https://github.com/swKyungbock/2023Python/wiki/00_%EC%98%A4%EB%A6%AC%EC%97%94%ED%85%8C%EC%9D%B4%EC%85%98)<br><br>
 
